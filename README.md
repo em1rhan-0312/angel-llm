@@ -70,13 +70,13 @@ ollama run angel-3b
 
 ## Project-0312 Ecosystem
 
-* **[AngelOS](https://github.com)** — Custom Linux distribution
-* **[Angelgram](https://github.com)** — Custom Telegram client
-* **[0312-OSINT](https://github.com)** — Multi-platform OSINT framework
+* **[AngelOS](https://github.com/em1rhan-0312/AngelOS)** — Custom Linux distribution
+* **[Angelgram](https://github.com/em1rhan-0312/Angelgram)** — Custom Telegram client
+* **[0312-OSINT](https://github.com/em1rhan-0312/0312-OSINT)** — Multi-platform OSINT framework
 
 ---
 
 ## Developer & License
 
-* **Developer:** [emirhan.0312](https://github.com) — *Project-0312*
+* **Developer:** [emirhan.0312](https://github.com/em1rhan-0312) — *Project-0312*
 * **License:** Apache 2.0 (subject to base model license terms)
